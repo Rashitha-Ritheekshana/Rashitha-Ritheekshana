@@ -75,7 +75,7 @@ Expected Graduation: 2028
 
 ## 🌐 Connect With Me
 
-- GitHub: [Your GitHub Profile](https://github.com/Rashitha-Ritheekshana)
+- GitHub: https://github.com/Rashitha-Ritheekshana
 - LinkedIn: Coming soon
 
 ---
